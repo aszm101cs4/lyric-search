@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lyric Search | CS4</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="app-header">
+            <h1>Lyric Search</h1>
+            <p>Explore song lyrics and study challenging vocabulary words</p>
+        </header>
+
+        <section class="search-panel">
+            <div class="search-row">
+                <input type="text" id="search-input" placeholder="Search song title or artist">
+                <button type="button" id="search-btn">Search Lyrics</button>
+            </div>
+            <p id="status-text" class="status-text hidden">Searching lyrics and analyzing vocabulary...</p>
+        </section>
+
+        <div id="error-box" class="error-box hidden"></div>
+
+        <main id="results-grid" class="results-grid hidden">
+            <article class="panel">
+                <div class="track-meta">
+                    <h2 id="track-title">Track Title</h2>
+                    <p id="track-artist" class="meta-muted">Artist Name</p>
+                    <p id="track-album" class="meta-muted">Album Name</p>
+                </div>
+                <div id="lyrics-display" class="lyrics-box"></div>
+            </article>
+
+            <aside class="panel">
+                <h3>Vocabulary Study Words</h3>
+                <p class="hint-text">Click word to highlight occurrences in lyrics.</p>
+                <div id="vocab-list" class="vocab-list"></div>
+            </aside>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
