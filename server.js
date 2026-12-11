@@ -59,7 +59,7 @@ app.get('/api/lyrics', async (request, response) => {
     }
 });
 
-// route root path to explainer.html
+// route root path to index.html
 app.get('/', (request, response) => {
     response.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
